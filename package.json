@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "build:bs": "postcss node_modules/bootstrap/dist/css/bootstrap.min.css -o css/bootstrap-scoped.css",
+    "build:bs-source": "postcss node_modules/bootstrap/dist/css/bootstrap.css -o css/bootstrap-scoped.css"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.3",
+    "postcss": "^8.4.35",
+    "postcss-cli": "^11.0.0",
+    "postcss-prefix-selector": "^2.1.0"
+  }
+}
